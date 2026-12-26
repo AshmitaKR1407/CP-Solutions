@@ -15,18 +15,24 @@ public class Main {
             
             // Your code goes here
             boolean sorted = true;
-            
-            for (int i=1;i<n;i++){
-                if(d[i] < d[i - 1]){
+
+            for (int i = 1; i < n; i++) {
+                if (d[i] < d[i - 1]) {
                     sorted = false;
                     break;
                 }
             }
+
             if (sorted) {
                 System.out.println("Yes");
             } else {
                 System.out.println("No");
             }
         }
+
+        scanner.close();
     }
 }
+        
+    
+
