@@ -4,22 +4,25 @@ public class Main {
     public static void main(String[] args) {
         // Write your code here
         Scanner sc = new Scanner(System.in);
-            int t = sc.nextInt();
+        if(sc.hasNextInt()){
+            int T = sc.nextInt();
             
-            while (t-- > 0){
-                int n = sc.nextInt();
+            while(T-- > 0){
+                int N = sc.nextInt();
+                int[] A = new int[N];
                 
-                int[] a = new int[n];
-                for (int i=0;i<n;i++){
-                a[i]= sc.nextInt();
-            }
-            int count = 1;
-            for (int i=1;i<n;i++){
-                if (a[i] != a[i - 1]){
-                    count++;
+                for (int i=0;i<N;i++){
+                    A[i] = sc.nextInt();
                 }
+                int minFrames = 1;
+                for(int i=1;i<N;i++){
+                    if(A[i] != A[i - 1]){
+                        minFrames++;
+                    }
+                }
+                System.out.println(minFrames);;
             }
-            System.out.println(count);
         }
+        sc.close();
     }
 }
