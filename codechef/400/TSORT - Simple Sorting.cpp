@@ -7,22 +7,18 @@ class Codechef
 	public static void main (String[] args) throws java.lang.Exception
 	{
 		// your code goes here
-        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
-        PrintWriter out = new PrintWriter(new BufferedOutputStream(System.out));
+        Scanner sc = new Scanner(System.in);
+        int N = sc.nextInt();
+        int [] A = new int[N];
         
-        String line = br.readLine();
-        if (line == null) return;
-        int n = Integer.parseInt(line.trim());
-        
-        int[] arr = new int[n];
-        for (int i=0;i<n;i++){
-            arr[i] = Integer.parseInt(br.readLine().trim());
+        for(int i=0;i<N;i++){
+            A[i] = sc.nextInt();
         }
-        Arrays.sort(arr);
+        Arrays.sort(A);
         
-        for(int i=0;i<n;i++){
-            out.println(arr[i]);
+        for(int i=0;i<N;i++){
+            System.out.println(A[i]);
         }
-        out.flush();
+        sc.close();
 	}
 }
