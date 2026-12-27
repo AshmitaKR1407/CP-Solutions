@@ -8,22 +8,28 @@ class Codechef
 	{
 		// your code goes here
         Scanner sc = new Scanner(System.in);
-        if (sc.hasNextInt()) {
-            int t = sc.nextInt();
-            while (t-- > 0){
-                String s = sc.next();
-                String guess = sc.next();
-                StringBuilder m = new StringBuilder();
-                for (int i=0;i<5;i++){
-                    if (s.charAt(i) == guess.charAt(i)) {
-                        m.append('G');
-                    } else {
-                        m.append('B');
-                    }
+
+        int t = sc.nextInt();
+
+        while (t-- > 0) {
+            String s = sc.next();
+            String guess = sc.next();
+
+            String result = "";
+
+            for (int i = 0; i < 5; i++) {
+
+                if (s.charAt(i) == guess.charAt(i)) {
+                    result += "G";
+                } else {
+                    result += "B";
                 }
-                System.out.println(m.toString());
             }
+
+            System.out.println(result);
         }
+
         sc.close();
-	}
+    }
 }
+	
